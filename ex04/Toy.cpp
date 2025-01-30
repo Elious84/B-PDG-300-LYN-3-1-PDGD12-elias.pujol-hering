@@ -64,3 +64,4 @@ std::ostream &operator<<(std::ostream &out, const Toy &toy) {
     out << toy.getAscii() << std::endl;
     return out;
 }
+
