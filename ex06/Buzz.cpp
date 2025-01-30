@@ -25,6 +25,6 @@ bool Buzz::speak(const std::string &speak)
 }
 
 bool Buzz::speak_es(const std::string &statement) {
-    std::cout << this->getName() << " senorita \"" << statement << "\" senorita" << std::endl;
+    std::cout << "BUZZ: " << this->getName() << " senorita \"" << statement << "\" senorita" << std::endl;
     return true;
 }
