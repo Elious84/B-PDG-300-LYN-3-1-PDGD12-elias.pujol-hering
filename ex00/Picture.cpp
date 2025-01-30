@@ -29,17 +29,14 @@ Picture::Picture(const std::string &file)
 
 bool Picture::getPictureFromFile(const std::string &file) {
     std::ifstream infile(file);
+    std::ostringstream oss;
+
     if (!infile.is_open()) {
         data = "ERROR";
         return false;
     }
-    std::string temp;
-    data.clear();
-    while (std::getline(infile, temp)) {
-        data += temp + "\n";
-    }
-    int size = data.length();
-    data[size - 1] = '\0';
+    oss << infile.rdbuf();
+    data = oss.str();
     infile.close();
     return true;
 }
