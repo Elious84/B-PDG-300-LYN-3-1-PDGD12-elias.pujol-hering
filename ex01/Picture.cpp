@@ -36,6 +36,7 @@ bool Picture::getPictureFromFile(const std::string &file) {
         return false;
     }
     oss << infile.rdbuf();
+    data = oss.str();
     infile.close();
     return true;
 }
@@ -46,7 +47,7 @@ Picture &Picture::operator<<(const std::string &newdata)
     return *this;
 }
 
-Picture Picture::operator=(const Picture &content)
+Picture &Picture::operator=(const Picture &content)
 {
     data = content.data;
     return *this;

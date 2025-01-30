@@ -39,6 +39,7 @@ std::string Toy::getAscii() const {
     return picture.data;
 }
 
+
 Toy &Toy::operator=(const Toy &toy) {
     picture = toy.picture;
     _name = toy._name;

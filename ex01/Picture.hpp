@@ -18,7 +18,7 @@ class Picture {
         bool getPictureFromFile(const std ::string&);
         std::string data;
         Picture &operator<<(const std::string &data);
-        Picture operator=(const Picture &content);
+        Picture &operator=(const Picture &content);
 };
 
 #endif /* !PICTURE_HPP_ */

@@ -11,14 +11,13 @@ class Toy {
             BASIC_TOY,
             ALIEN
         };
-
         Toy();
         Toy(ToyType type, const std::string& name, const std::string& filename);
         ~Toy();
         ToyType getType() const;
         const std::string& getName() const;
-        std::string setName(const std::string&);
-        bool setAscii(const std::string&);
+        std::string setName(const std::string& newName);
+        bool setAscii(const std::string& filename);
         std::string getAscii() const;
         Toy &operator=(const Toy &);
         Toy &operator<<(const std::string &);
