@@ -14,4 +14,3 @@ Buzz::Buzz(std::string name, std::string ascii) : Toy(BUZZ, name, ascii)
 Buzz::~Buzz()
 {
 }
-

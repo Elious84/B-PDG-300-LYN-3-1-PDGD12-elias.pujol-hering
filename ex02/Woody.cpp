@@ -16,3 +16,4 @@ Woody::Woody(std::string name, std::string ascii) : Toy(BUZZ, name, ascii)
 Woody::~Woody()
 {
 }
+

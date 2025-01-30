@@ -13,6 +13,7 @@ class Buzz : public Toy {
         Buzz(std::string name, std::string ascii = "buzz.txt");
         ~Buzz();
 
+
     protected:
     private:
 };

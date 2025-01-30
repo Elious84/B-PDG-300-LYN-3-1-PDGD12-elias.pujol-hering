@@ -47,8 +47,8 @@ Toy &Toy::operator=(const Toy &toy) {
     return *this;
 }
 
-Toy &Toy::operator<<(const std::string &name) {
-    _name = name;
+Toy &Toy::operator<<(const std::string &new_picture) {
+    picture = new_picture;
     return *this;
 }
 
